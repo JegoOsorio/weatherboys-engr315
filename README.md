@@ -188,7 +188,7 @@ Saved results/q3_plot.png
 ## Reflections
 
 **Jego:**
-[write]
+This project involved a lot of coding, but it was doable. It was an assignment I worked on in the background while keeping up with my other classes, so I spread the work out over time instead of doing it all at once. The most interesting part for me was actually working in GitHub. I have known about the site for a long time, but I had never used it before this project. Setting up a repo and putting the code, results and README together was a new experience. I found the questions interesting, and the weather topic made the project more enjoyable. Using real data to answer questions with code made the analysis feel more meaningful. If I did it again, I would try to be more organized from the start and I think I did well overall. I feel a bit better about my skills than I did at the start of the course, especially when it comes to working with code and data. I thought this was an interesting project, but it was also a lot of work. Overall I enjoyed the topic and the chance to try a tool like GitHub.
 
 **Gavin:**
 [write]
