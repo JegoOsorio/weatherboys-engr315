@@ -165,9 +165,22 @@ Saved results/q3_plot.png
 - **Q3:** There is a clear but weak trend. Pressure goes down about 0.15 hPa for every 1 deg C increase in temperature (r = -0.22), but temperature explains only about 5% of the pressure changes. We expected little or no trend, so the trend is real but small, and the scatter plot shows a lot of spread around the line.
 - **Limits:** (1) Temperatures are whole degrees C, so daily max, min and range are rounded. (2) We call a day wet if any hourly reading shows precipitation above 0 mm. A different rule could change the numbers a bit. (3) Both temperature and pressure change with the seasons, so the Q3 trend may partly reflect seasonal patterns, and the same could be true of the wet/dry comparisons. (4) These results are for one station and cannot be applied to other places without checking them.
 
+## Individual Reflections
+
+### Jego Osorio
+This project involved a lot of coding, but it was doable. I worked on it in the background of my other classes. Working in GitHub was interesting. I have known about the site for a long time, but I had never used it before this project. The questions were interesting, and I enjoyed the weather topic. I would try to be more organized, although I think I did well. I feel a bit better about my skills than I did at the start of the semester. This was an interesting project, but it was a lot of work.
+
+### Seth Leland
+This project helped me get more comfortable working with Python and real-world data. The hardest part was cleaning the large amount of weather data, and I learned how important it is to organize data properly so the results are accurate. I also found it interesting that statistical methods could show patterns, like comparing wet and dry days and temperature with pressure. If I did it again, I would organize the code and divide the work earlier. I feel more confident using Python and working with datasets after this project.
+
+### Gavin White
+I learned how much information can be found in real-world data. I did not expect weather to be something we could analyze in so many ways. Comparing pressure and temperature on wet and dry days showed me how Python can answer real engineering questions, and I learned more about making graphs and using statistical tests to support our conclusions. Splitting the project into different questions helped our group stay organized. If I did it again, I would spend more time checking our data and results throughout the project. I feel like I improved my coding and data analysis skills.
+
+---
+
 ## Actions That Need to Be Completed
 
-*Checklist to be filled in (steps for someone who wants to repeat the project, plus any issues we run into).*
+All project steps are done:
 
 - [x] Download the station CSVs (2015–2025)
 - [x] Put them in a `data/` folder (not uploaded to GitHub, they are about 15 MB each)
@@ -175,26 +188,18 @@ Saved results/q3_plot.png
 - [x] Q2 script, output and plot
 - [x] Q3 script, output and plot
 - [x] Write conclusions
-- [ ] Phase 3: double check the wet-day rule, add screenshots/diagram, build the presentation and demo
+- [x] Presentation and live demo
+- [x] Individual reflections
 
 **How to repeat our results:**
 1. Install the packages: `pip install pandas scipy matplotlib`
-2. Download the Luray Caverns Airport LCD CSVs for 2015-2025 and put them in a folder named `data/` in the main repo folder.
+2. Download the Luray Caverns Airport LCD CSVs for 2015-2025 from the NOAA link above and put them in a folder named `data/` in the main repo folder.
 3. From the main repo folder, run `python scripts/q1_pressure_wet_vs_dry.py`, then the Q2 and Q3 scripts.
 4. Each script prints its metrics and saves a plot in `results/`.
 
-**Issues so far:** none that block the project. The station has no daily summary columns, so we calculate daily values from the hourly readings.
+**Issues:** none that block the project. The station has no daily summary columns, so we calculate daily values from the hourly readings.
 
-## Reflections
-
-**Jego:**
-This project involved a lot of coding, but it was doable. It was an assignment I worked on in the background while keeping up with my other classes, so I spread the work out over time instead of doing it all at once. The most interesting part for me was actually working in GitHub. I have known about the site for a long time, but I had never used it before this project. Setting up a repo and putting the code, results and README together was a new experience. I found the questions interesting, and the weather topic made the project more enjoyable. Using real data to answer questions with code made the analysis feel more meaningful. If I did it again, I would try to be more organized from the start and I think I did well overall. I feel a bit better about my skills than I did at the start of the course, especially when it comes to working with code and data. I thought this was an interesting project, but it was also a lot of work. Overall I enjoyed the topic and the chance to try a tool like GitHub.
-
-**Gavin:**
-[write]!
-
-**Seth:**
-[write]!
+---
 
 ## References / Source Files
 
